@@ -76,7 +76,7 @@ PyYAML==6.0
 requests==2.27.1
 rich==12.4.1
 rstr==3.1.0
-sh==1.14.2
+sh==2.2.4
 simplejson==3.17.6
 six==1.16.0
 skia-pathops==0.7.2
